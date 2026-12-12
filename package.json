@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "Procedural terrain with thermal erosion, water and mesh export",
-  "author": "Ivan Beneda",
+  "homepage": "https://ivan-beneda.vezen.chatgpt.site/?p=island-lab",
+  "repository": "github:Ivan-Beneda/island-lab",
   "type": "module",
   "engines": {
     "node": ">=24"
