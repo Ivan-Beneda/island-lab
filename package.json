@@ -1,0 +1,24 @@
+{
+  "name": "island-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Procedural terrain with thermal erosion, water and mesh export",
+  "author": "Ivan Beneda",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}
